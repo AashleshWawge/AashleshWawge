@@ -1,35 +1,46 @@
 <h1 align="center">Hey, I’m Aashlesh Wawge 👋</h1>
 <p align="center"><strong>Full-stack developer · PICT IT ’26 · Pune, India</strong></p>
-<p align="center"><img src="./profile-terminal.gif" width="752" alt="Animated terminal: full-stack development, learning Python and FastAPI, and an ASCII request moving from the UI through the API to the database"></p>
+<p align="center"><img src="./profile-terminal.gif" width="752" alt="Looping terminal animation showing a request moving through the UI, API, and database"></p>
 
-I’m a curiosity-driven developer who likes figuring out how things work end to end, from the UI to the API to the database. I’m learning **Python and FastAPI** and working toward **AI engineering**, starting with LLMs, prompt engineering, and RAG.
+## 👋 About me
 
-[LinkedIn](https://www.linkedin.com/in/aashleshwawge/) · [GitHub repositories](https://github.com/AashleshWawge?tab=repositories)
+- I’m a curiosity-driven full-stack developer. I like building features end to end, from the UI to the API to the database.
+- I’m learning **Python and FastAPI** and working toward **AI engineering**, starting with LLMs, prompt engineering, and RAG.
+- I served as **Secretary of the PICT ACM Student Chapter**, coordinating across teams and mentoring juniors.
 
-### 🛠 Tech Stack
+## 🛠 Tech stack
 
-![JavaScript, React, Node.js, Express, PostgreSQL, Python, Docker, and AWS](https://skillicons.dev/icons?i=js,react,nodejs,express,postgres,py,docker,aws&perline=8)
+- **Languages**  
+  ![JavaScript, Python, Java, and C++](https://skillicons.dev/icons?i=js,py,java,cpp)
+- **Web & mobile**  
+  ![React, Node.js, Express, and Flutter](https://skillicons.dev/icons?i=react,nodejs,express,flutter)
+- **Databases**  
+  ![PostgreSQL, MySQL, and MongoDB](https://skillicons.dev/icons?i=postgres,mysql,mongodb)
+- **Cloud & tools**  
+  ![AWS, Firebase, Docker, Git, GitHub, and Postman](https://skillicons.dev/icons?i=aws,firebase,docker,git,github,postman&perline=6)
+- **Learning now**  
+  ![Python and FastAPI](https://skillicons.dev/icons?i=py,fastapi)
 
-- **Languages:** JavaScript, Python, Java, C++
-- **Web & mobile:** React, Node.js, Express, Flutter
-- **Databases:** PostgreSQL, MySQL, MongoDB, SQL Server
-- **Data:** Pandas, NumPy, PySpark
-- **Cloud & integrations:** AWS EC2, S3, Lambda, Google Workspace APIs, Mailgun, Firebase Cloud Messaging
-- **Tools:** Git, GitHub, Docker, Postman
+## 💼 Work
 
-### 🚀 Selected Work
-- **Aiyonix CRM:** Built CRM features across the UI, APIs, and database. Shipped bulk email for **up to 1,000 personalized emails per batch**, with Mailgun webhooks for delivery tracking. Worked on Google Workspace integrations using OAuth 2.0.
-- **iTechSeed Pallet Inventory App:** Digitized pallet inventory workflows with Flutter, Express APIs, and SQL Server.
-- **PictoFest Platform:** Built paginated REST APIs and implemented JWT-based role access for an event platform.
-- **Pulzion App:** Built Flutter screens, integrated event APIs, and contributed to an app that reached **650+ downloads**.
+- **Aiyonix Solutions · Software Development Intern**
+  - Built CRM features across the UI, APIs, and database for mutual fund distributors.
+  - Shipped bulk email for **up to 1,000 personalized emails per batch**, with delivery tracking through Mailgun webhooks.
+  - Worked on Google Workspace integrations using OAuth 2.0.
+  - Used my [@aashlesh-aionyix](https://github.com/aashlesh-aionyix) GitHub account for this work.
+- **iTechSeed · App Developer Intern**
+  - Digitized pallet inventory workflows with Flutter and built Express APIs backed by SQL Server.
 
-I also served as **Secretary of the PICT ACM Student Chapter**, coordinating across teams and mentoring juniors.
+## 📊 GitHub activity
 
-### 📊 GitHub Activity
-
-<details>
-<summary>Show my public GitHub stats</summary>
+- **Personal:** [@AashleshWawge](https://github.com/AashleshWawge)
+- **Aiyonix work:** [@aashlesh-aionyix](https://github.com/aashlesh-aionyix)
 
 ![Public GitHub stats for AashleshWawge](https://github-readme-stats-fast.vercel.app/api?username=AashleshWawge&show_icons=true&theme=github_dark&hide_rank=true)
 
-</details>
+![3D snapshot of Aashlesh’s public GitHub contributions](./contributions-3d.svg)
+
+## 📬 Contact
+
+- **Gmail:** [aashleshvwawge@gmail.com](mailto:aashleshvwawge@gmail.com)
+- **LinkedIn:** [Aashlesh Wawge](https://www.linkedin.com/in/aashleshwawge/)
