@@ -11,12 +11,12 @@
 
 - I shipped **25+ features at Aiyonix Solutions** using my [work GitHub account](https://github.com/aashlesh-aionyix).
 - Open to **full-time roles, freelance projects, and open-source work**.
-- **Gmail:** [aashleshvwawge@gmail.com](mailto:aashleshvwawge@gmail.com)
+- **Gmail:** [aashleshvwawge@gmail.com](https://mail.google.com/mail/?view=cm&fs=1&to=aashleshvwawge%40gmail.com)
 
 ### Connect with me
 
 <p>
-<a href="mailto:aashleshvwawge@gmail.com"><img src="./contact-gmail.png" width="186" alt="Email me on Gmail"></a>
+<a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=aashleshvwawge%40gmail.com"><img src="./contact-gmail.png" width="186" alt="Email me on Gmail"></a>
 <a href="https://www.linkedin.com/in/aashleshwawge/"><img src="./contact-linkedin.png" width="186" alt="Connect with me on LinkedIn"></a>
 <a href="https://x.com/callmeaaash"><img src="./contact-twitter.png" width="186" alt="Follow @callmeaaash on X"></a>
 </p>
