@@ -24,15 +24,15 @@
 ## 🛠 Tech stack
 
 - **Languages**  
-  ![JavaScript, Python, Java, and C++](https://skillicons.dev/icons?i=js,py,java,cpp)
+  [![JavaScript, Python, Java, and C++](https://skillicons.dev/icons?i=js,py,java,cpp)](https://skillicons.dev/)
 - **Web & mobile**  
-  ![React, Node.js, Express, and Flutter](https://skillicons.dev/icons?i=react,nodejs,express,flutter)
+  [![React, Node.js, Express, and Flutter](https://skillicons.dev/icons?i=react,nodejs,express,flutter)](https://skillicons.dev/)
 - **Databases**  
-  ![PostgreSQL, MySQL, and MongoDB](https://skillicons.dev/icons?i=postgres,mysql,mongodb)
+  [![PostgreSQL, MySQL, and MongoDB](https://skillicons.dev/icons?i=postgres,mysql,mongodb)](https://skillicons.dev/)
 - **Cloud & tools**  
-  ![AWS, Firebase, Docker, Git, GitHub, and Postman](https://skillicons.dev/icons?i=aws,firebase,docker,git,github,postman&perline=6)
+  [![AWS, Firebase, Docker, Git, GitHub, and Postman](https://skillicons.dev/icons?i=aws,firebase,docker,git,github,postman&perline=6)](https://skillicons.dev/)
 - **Learning now**  
-  ![Python and FastAPI](https://skillicons.dev/icons?i=py,fastapi)
+  [![Python and FastAPI](https://skillicons.dev/icons?i=py,fastapi)](https://skillicons.dev/)
 
 ## 📊 GitHub activity
 
