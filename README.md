@@ -1,42 +1,31 @@
-# Hey, I’m Aashlesh 👋
+<h1 align="center">Hey, I’m Aashlesh Wawge 👋</h1>
+<p align="center"><strong>Full-stack developer · PICT IT ’26 · Pune, India</strong></p>
+<p align="center"><img src="./profile-terminal.gif" width="752" alt="Animated terminal: full-stack development, learning Python and FastAPI, and an ASCII request moving from the UI through the API to the database"></p>
 
-**Backend developer · PICT IT ’26 · Pune, India**
+I’m a curiosity-driven developer who likes figuring out how things work end to end, from the UI to the API to the database. I’m learning **Python and FastAPI** and working toward **AI engineering**, starting with LLMs, prompt engineering, and RAG.
 
-I like building the parts of an app you don’t see: APIs, database schemas, and integrations that keep things running. I’ve worked on a CRM for mutual fund distributors, a warehouse inventory app, and platforms for campus events.
+[LinkedIn](https://www.linkedin.com/in/aashleshwawge/) · [GitHub repositories](https://github.com/AashleshWawge?tab=repositories)
 
-![Animated terminal: Aashlesh builds APIs and webhooks with Node.js and PostgreSQL, and is learning Python and FastAPI.](./profile-terminal.gif)
+### 🛠 Tech Stack
 
-## 🚀 Selected work
+![JavaScript, React, Node.js, Express, PostgreSQL, Python, Docker, and AWS](https://skillicons.dev/icons?i=js,react,nodejs,express,postgres,py,docker,aws&perline=8)
 
-### CRM for Mutual Fund Distributors · Aiyonix Solutions
-I built a Mailgun integration that sends **up to 1,000 personalized emails per batch** and tracks delivery status via webhooks. I also built CRM features across the UI, APIs, and database, and integrated Google Workspace APIs using OAuth 2.0.
+- **Languages:** JavaScript, Python, Java, C++
+- **Web & mobile:** React, Node.js, Express, Flutter
+- **Databases:** PostgreSQL, MySQL, MongoDB, SQL Server
+- **Data:** Pandas, NumPy, PySpark
+- **Cloud & integrations:** AWS EC2, S3, Lambda, Google Workspace APIs, Mailgun, Firebase Cloud Messaging
+- **Tools:** Git, GitHub, Docker, Postman
 
-`Node.js` `Express` `PostgreSQL` `Mailgun` `OAuth 2.0`
+### 🚀 Selected Work
+- **Aiyonix CRM:** Built CRM features across the UI, APIs, and database. Shipped bulk email for **up to 1,000 personalized emails per batch**, with Mailgun webhooks for delivery tracking. Worked on Google Workspace integrations using OAuth 2.0.
+- **iTechSeed Pallet Inventory App:** Digitized pallet inventory workflows with Flutter, Express APIs, and SQL Server.
+- **PictoFest Platform:** Built paginated REST APIs and implemented JWT-based role access for an event platform.
+- **Pulzion App:** Built Flutter screens, integrated event APIs, and contributed to an app that reached **650+ downloads**.
 
-### Pallet Inventory App · iTechSeed
-I built Flutter workflows that replaced manual pallet tracking and wrote Express APIs backed by SQL Server.
+I also served as **Secretary of the PICT ACM Student Chapter**, coordinating across teams and mentoring juniors.
 
-`Flutter` `Express` `SQL Server`
-
-### PictoFest ’25 · Event platform
-I built paginated APIs for the admin dashboard and used JWT-based role checks to control access.
-
-`Express` `PostgreSQL` `JWT`
-
-### [Pulzion ’24](https://play.google.com/store/apps/details?id=com.pasc24app.pulzion24) · Event app
-I built Flutter screens for registration and event information and connected them to backend APIs. The app reached **650+ downloads** during the fest.
-
-`Flutter` `REST APIs`
-
-## 🛠 What I work with
-
-**Backend:** JavaScript, Node.js, Express, REST APIs, webhooks  
-**Data:** PostgreSQL, SQL Server, Python, Pandas  
-**Also:** React, Flutter, AWS EC2/S3, Docker
-
-Outside of code, I served as **Secretary of the PICT ACM Student Chapter**, where I coordinated events across teams and mentored junior members.
-
-## 📊 GitHub activity
+### 📊 GitHub Activity
 
 <details>
 <summary>Show my public GitHub stats</summary>
@@ -44,5 +33,3 @@ Outside of code, I served as **Secretary of the PICT ACM Student Chapter**, wher
 ![Public GitHub stats for AashleshWawge](https://github-readme-stats-fast.vercel.app/api?username=AashleshWawge&show_icons=true&theme=github_dark&hide_rank=true)
 
 </details>
-
-[LinkedIn](https://in.linkedin.com/in/aashleshwawge) · [GitHub repositories](https://github.com/AashleshWawge?tab=repositories)
