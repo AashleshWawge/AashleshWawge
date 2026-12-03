@@ -38,7 +38,7 @@
 
 ![Public GitHub stats for AashleshWawge](https://github-readme-stats-fast.vercel.app/api?username=AashleshWawge&show_icons=true&theme=github_dark&hide_rank=true)
 
-![3D snapshot of Aashlesh’s public GitHub contributions](./contributions-3d.svg)
+![Looping anime rooftop scene: a moonlit city, drifting clouds, and a rooftop silhouette with parallax](./anime-rooftop.gif)
 
 ## 📬 Contact
 
