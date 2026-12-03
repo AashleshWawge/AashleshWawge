@@ -1,4 +1,4 @@
-<h1 align="center">Hey, I’m Aashlesh Wawge 👋</h1>
+<h1 align="center">Hey, I’m Aashlesh Wawge</h1>
 <p align="center"><strong>Full-stack developer · PICT IT ’26 · Pune, India</strong></p>
 <p align="center"><img src="./stack-in-motion-hd.gif" width="768" alt="Animated tech stack with Git: tools orbit and assemble into a full-stack app while Python and FastAPI wait in the learning lane"></p>
 <p align="center"><img src="https://komarev.com/ghpvc/?username=AashleshWawge&amp;label=%24+profile+--views&amp;color=3fb990&amp;style=flat-square" alt="Profile view counter: page hits"></p>
