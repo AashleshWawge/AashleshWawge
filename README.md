@@ -7,8 +7,6 @@
 
 - I’m a curiosity-driven full-stack developer. I like building features end to end, from the UI to the API to the database.
 - I’m learning **Python and FastAPI** and working toward **AI engineering**, starting with LLMs, prompt engineering, and RAG.
-- I served as **Secretary of the PICT ACM Student Chapter**, coordinating across teams and mentoring juniors.
-
 - I shipped **25+ features at Aiyonix Solutions** using my [work GitHub account](https://github.com/aashlesh-aionyix).
 - Open to **full-time roles, freelance projects, and open-source work**.
 - **Gmail:** [aashleshvwawge@gmail.com](https://mail.google.com/mail/?view=cm&fs=1&to=aashleshvwawge%40gmail.com)
