@@ -36,6 +36,6 @@
 
 - **Gmail:** [aashleshvwawge@gmail.com](mailto:aashleshvwawge@gmail.com)
 
-<a href="https://www.linkedin.com/in/aashleshwawge/"><img src="https://skillicons.dev/icons?i=linkedin" width="40" alt="LinkedIn"></a>
+<a href="https://www.linkedin.com/in/aashleshwawge/"><img src="https://skillicons.dev/icons?i=linkedin" width="40" alt="LinkedIn"></a> <a href="https://x.com/callmeaaash"><img src="https://skillicons.dev/icons?i=twitter" width="40" alt="X / Twitter"></a>
 
 ![Looping anime rooftop scene: a moonlit city, drifting clouds, and a rooftop silhouette with parallax](./anime-rooftop.gif)
